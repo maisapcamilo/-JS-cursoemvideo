@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio3</title>
+</head>
+<body>
+    <h1>Desafio antes e depois</h1>
+
+    <input type="button" value="Antecessor e Sucessor" onclick="verificar()">
+
+    <script>
+        function verificar () {
+            let n1 = window.prompt('Digite um número inteiro qualquer')
+            let n2 = Number(n1)
+            alert(`Antes de ${n1}, temos o número ${n2 - 1}. Depois de ${n1}, temos ${n2+1}`)
+
+        }
+
+    </script>
+</body>
+</html>
