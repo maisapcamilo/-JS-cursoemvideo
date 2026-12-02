@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de medidas</title>
+</head>
+<body>
+    <h1>Conversor de Medidas</h1>
+    <input type="button" value="Converter" onclick="converter()">
+
+    <div id="res">
+        
+    </div>
+
+
+    <script>
+        let res = document.getElementById('res')
+        function converter() {
+            let num  = window.prompt('Digite uma distância em metros (m)')
+            let n1 = Number(num)
+            res.innerHTML = `<p><strong>A distância de ${n1} metros, corresponde a... </strong><p>`
+            res.innerHTML += `<p>${n1/1000} quilômetros (km)</p>`
+            res.innerHTML += `<p>${n1/100} hectâmetros (hm)</p>`
+            res.innerHTML += `<p>${n1/10} decâmetros (dam)</p>`
+            res.innerHTML += `<p>${n1*10} decímetros (dm)</p>`
+            res.innerHTML += `<p>${n1*100} centímetros (cm)</p>`
+            res.innerHTML += `<p>${n1*1000} milímetros (mm)</p>`
+            
+        }
+        
+
+
+    </script>
+</body>
+</html>
