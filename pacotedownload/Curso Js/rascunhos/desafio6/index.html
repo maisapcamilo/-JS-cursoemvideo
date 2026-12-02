@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de temperaturas</title>
+</head>
+<body>
+    <h1>Conversor de Temperaturas</h1>
+    <input type="button" value="Converter" onclick="converter()">
+
+    <div id="res">
+        <p>Clique no botão acima para iniciar.</p>
+
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function converter() {
+            let num = window.prompt('Digite uma temperatura em °C (Celcius)')
+            let n1 = Number(num)
+            let F = (n1*1.8) + 32
+            res.innerHTML = `<p><strong>A temperatura de ${n1}°C, corresponde a...</strong></p>`
+            res.innerHTML += `<p>${n1+273.15} K (Kelvin)</p>`
+            res.innerHTML += `${F} F (Fahrenheit)`
+        }
+
+    </script>
+
+</body>
+</html>
