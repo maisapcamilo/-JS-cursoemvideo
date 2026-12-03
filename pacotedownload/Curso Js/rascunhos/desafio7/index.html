@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Dolar</title>
+</head>
+<body>
+    <h1>Conversor R$ - US$</h1>
+    <input type="button" value="Converter" onclick="converter()">
+
+    <div id="res">
+        <br>Clique no botão acima para iniciar.
+    </div>
+
+    <script>
+        let us = window.prompt('Antes de mais nada. Quanto está a cotação do dolar agora?')
+        let res = document.getElementById('res')
+
+        function converter() {
+            let rs = window.prompt('quantos reais você tem na carteira?')
+            let U = Number(us)
+            let R = Number(rs)
+            res.innerHTML = `<p>Com esse valor você consegue comprar ${(R/U).toFixed(2)} dolares</p>`
+            
+        }
+
+
+
+    </script>
+</body>
+</html>
