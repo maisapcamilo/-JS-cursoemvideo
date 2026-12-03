@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calcular Desconto</h1>
+    <input type="button" value="Desconto de 10%" onclick="calcular()">
+
+    <div id="res">
+        <br>Clique no botão acima para iniciar.
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function calcular() {
+            let prod = window.prompt('Qual  o produto que você está comprando?')
+            let preço = window.prompt(`Qual é o preço  de ${prod}?`)
+            let p = Number(preço)
+            res.innerHTML = `<p><strong>Calculando desconto de 10% para ${prod}</strong></p>`
+            res.innerHTML += `<p>O preço original era de R$${preço}.</p>`
+            res.innerHTML += `Você acaba de ganhar R$${p*0.1} de desconto (-10%).`
+            res.innerHTML += `<p>No fim, você vai pagar R$${p-(p*0.1)} no produto ${prod}.</p>`
+        }
+       
+    </script>
+</body>
+</html>
