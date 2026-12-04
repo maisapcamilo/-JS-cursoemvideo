@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reajuste salarial</title>
+</head>
+<body>
+    <h1>Reajuste salarial</h1>
+    <input type="button" value="Reajustar salario" onclick="reajustar()">
+    
+    <div id="res">
+        <br>Clique no botão acima para iniciar
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function reajustar () {
+            let nome = window.prompt('Qual é o nome do funcionário?')
+            let sal = window.prompt(`Qual é o salário de ${nome}`)
+            let reaj = window.prompt(`O salário de ${nome} vai ser reajustado em qual porcentagem?`)
+            let S = Number(sal)
+            let R = Number(reaj)
+            res.innerHTML = `<p><strong>${nome} recebeu um aumento salarial!<strong></p>`
+            res.innerHTML += `O slário atual era R$ ${S}.`
+            res.innerHTML += `<p>Com aumento de ${R}% o salário vai aumentar R$ ${S*R/100} no próximo mês.</p>`
+            res.innerHTML += `<p>E a partir dai, ${nome} vai passar a guanhar R$ ${S +(S*R/100)}.</p>`
+
+        }
+
+
+    </script>
+</body>
+</html>
