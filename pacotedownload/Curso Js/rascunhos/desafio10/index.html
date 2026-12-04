@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Resolvendo Bhaskara</h1>
+    <input type="button" value="Calcular" onclick="calcular()">
+
+    <div id="res">
+        <br>Considerando uma equação no formato <strong>a</strong>x² + <strong>b</strong>x + <strong>c</strong> = 0, aperte o botão acima para calcular o valor de delta.
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function calcular () {
+            let n1 = window.prompt('Qual é o valor de a?')
+            let n2 = window.prompt('Qual é o valor de b')
+            let n3 = window.prompt('Quaal é o valor de c')
+            let a = Number(n1)
+            let b = Number(n2)
+            let c = Number(n3)
+            res.innerHTML = `<p><strong>Resolvendo Bhaskara</strong></p>`
+            res.innerHTML += `<p>A equação atual é ${a}x² + ${b}x + ${c} = 0</p>`
+            res.innerHTML += `O cálculo realizado será delta = ${b}² - 4.${a}.${c}`
+            res.innerHTML += `<p>O valor calculado foi delta = ${b*b - 4*a*c}</p>`
+        }
+
+    </script>
+</body>
+</html>
