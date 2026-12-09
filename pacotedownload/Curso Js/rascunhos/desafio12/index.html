@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preço mudou</title>
+</head>
+<body>
+    <h1>Preço mudou</h1>
+    <input type="button" value="Verificar" onclick="verificar()">
+
+    <div id="res">
+        <br>Clique no botão acima para analizar a mudança de preço.
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function verificar() {
+            let preço1 = window.prompt('Qual era o preço anterior do produto?')
+            let preço2 = window.prompt('Qual é o preço atual do produto?')
+            let p1 = Number(preço1)
+            let p2 = Number(preço2)
+            res.innerHTML = `<p><strong>Analisando os valores informados</strong></p>`
+            res.innerHTML += `<p>O produto custava R$${p1} e agora custa R$${p2}.</p>`
+            if (p2 > p1){
+                res.innerHTML += '<p>Hoje o produto está mais caro.</p>'
+                res.innerHTML += `<p>O preço subiu R$${p2-p1} em relação ao preço anterior.</p>`
+                res.innerHTML += `Uma variação de ${((p2-p1)*100)/p1}% para cima.`
+            } else {
+                res.innerHTML += '<p>Hoje o produto está mais barato.</p>'
+                res.innerHTML += `<p>O preço baixou R$${p1-p2} em relação ao preço anterior.</p>`
+                res.innerHTML += `Uma variação de ${((p1-p2)*100)/p1}% para baixo.`
+            }
+        }
+    </script>
+</body>
+</html>
