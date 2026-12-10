@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situação do aluno</title>
+</head>
+<body>
+    <h1>Situação do aluno</h1>
+    <input type="button" value="Entre com as notas" onclick="verificar()">
+    <div id="res">
+        <p>Clique no botão acima para imformar as notas do aluno</p>
+    </div>
+
+    <script>
+        let res = document.getElementById('res')
+        function verificar() {
+            let nome = window.prompt('Qual é o nome do aluno?')
+            let nota1 = window.prompt(`Primeira nota de ${nome}`)
+            let nota2 = window.prompt(`Segunda nota de ${nome}`)
+            let n1 = Number(nota1)
+            let n2 = Number(nota2)
+            let media = (n1 + n2)/2
+            res.innerHTML = `<p><strong>Analisando a situação de ${nome}</strong></p>`
+            res.innerHTML += `<p>Com as notas ${n1} e ${n2}, a <strong>média é ${media} </strong> </p>`
+            if (media < 3) {
+                res.innerHTML += `Com média abaixo de 3,0, o aluno está <mark>REPROVADO</mark>`
+            } else if (media >= 3 && media <= 6) {
+                res.innerHTML += `Com média entre 3,0 e 6,0, o aluno está em <mark>RECUPERAÇÃO</mark>`
+            } else {
+                res.innerHTML += `Com média acima de 6,0, o aluno está <mark>APROVADO</mark>`
+            }
+        }
+    </script>
+    
+</body>
+</html>
